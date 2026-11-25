@@ -1,9 +1,9 @@
 {
-  "version": "1.7.3",
+  "version": "1.7.4",
   "download_url": "https://acbot.site/plans",
   "fixes": [
-    "Zoom out now uses an improved pinched zoom",
-    "MuMu taps no longer missed when the emulator lags",
-    "BlueStacks removed from the emulator list, LDPlayer is now default"
+    "Zoom out restored to a pinch",
+    "Added squad troop templates",
+    "Fixed LDPlayer defaulting to the wrong ADB port (now 5555)"
   ]
 }
