@@ -1,9 +1,7 @@
 {
-  "version": "1.7.4",
+  "version": "1.7.5",
   "download_url": "https://acbot.site/plans",
   "fixes": [
-    "Zoom out restored to a pinch",
-    "Added squad troop templates",
-    "Fixed LDPlayer defaulting to the wrong ADB port (now 5555)"
+    "UI changes"
   ]
 }
